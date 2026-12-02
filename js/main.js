@@ -27,14 +27,14 @@
     var n = window.innerWidth < 640 ? 11 : 16;
     for (var i = 0; i < n; i++) {
       var el = document.createElement("div");
-      var size = 26 + Math.random() * 30;
+      var size = 32 + Math.random() * 30;
       el.className = "float";
       el.style.cssText =
         "left:" + (Math.random() * 96).toFixed(1) + "%;width:" + size + "px;height:" + size + "px;" +
         "--dur:" + (16 + Math.random() * 16).toFixed(1) + "s;" +
         "--delay:" + (-Math.random() * 30).toFixed(1) + "s;" +
         "--sway:" + (3 + Math.random() * 3).toFixed(1) + "s;" +
-        "--o:" + (0.1 + Math.random() * 0.12).toFixed(2);
+        "--o:" + (0.38 + Math.random() * 0.27).toFixed(2);
       el.innerHTML = '<svg viewBox="0 0 64 64"><use href="#i-' + icons[i % icons.length] + '"/></svg>';
       box.appendChild(el);
     }
