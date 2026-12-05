@@ -71,9 +71,9 @@ body{min-height:100vh;min-height:100svh;overflow-x:hidden;line-height:1.5;-webki
   min-height:68px;padding:.75rem 1.1rem .75rem .9rem;overflow:hidden;border-radius:1.2rem;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);
   background:var(--card);box-shadow:0 10px 22px -14px color-mix(in srgb,var(--c) 55%,transparent);
   transition:transform .3s var(--pop),background .25s,color .25s,border-color .25s;animation:pop .7s var(--pop) backwards}
-.links>:nth-child(1){--c:#ee4d94}.links>:nth-child(2){--c:#3b82f6}.links>:nth-child(3){--c:#22b866}.links>:nth-child(4){--c:#f5a000}.links>:nth-child(5){--c:#14a8a0}.links>:nth-child(6){--c:#ff6b47}
+.links>:nth-child(1){--c:#ee4d94}.links>:nth-child(2){--c:#3b82f6}.links>:nth-child(3){--c:#22b866}.links>:nth-child(4){--c:#9b6bff}.links>:nth-child(5){--c:#f5a000}.links>:nth-child(6){--c:#14a8a0}.links>:nth-child(7){--c:#ff6b47}
 .links>:nth-child(1){animation-delay:2.1s}.links>:nth-child(2){animation-delay:2.22s}.links>:nth-child(3){animation-delay:2.34s}
-.links>:nth-child(4){animation-delay:2.46s}.links>:nth-child(5){animation-delay:2.58s}.links>:nth-child(6){animation-delay:2.7s}
+.links>:nth-child(4){animation-delay:2.46s}.links>:nth-child(5){animation-delay:2.58s}.links>:nth-child(6){animation-delay:2.7s}.links>:nth-child(7){animation-delay:2.82s}
 @keyframes pop{from{opacity:0;transform:translateY(26px) scale(.88)}}
 .link-card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;
   background:radial-gradient(11rem circle at var(--mx) var(--my),color-mix(in srgb,var(--c) 28%,transparent),transparent 70%)}
@@ -105,7 +105,7 @@ a.link-card:hover .arrow{color:#fff;transform:translate(.25rem,-.25rem)}
 .chips li{padding:.3rem .8rem;border-radius:999px;border:1px dashed var(--c);background:color-mix(in srgb,var(--c) 14%,#fff);font-size:.76rem;font-weight:800;color:var(--white);
   animation:pop .6s var(--pop) backwards}
 .chips li:nth-child(1){--c:#ee4d94}.chips li:nth-child(2){--c:#22b866}.chips li:nth-child(3){--c:#f5a000}
-.chips li:nth-child(1){animation-delay:2.8s}.chips li:nth-child(2){animation-delay:2.9s}.chips li:nth-child(3){animation-delay:3s}
+.chips li:nth-child(1){animation-delay:3s}.chips li:nth-child(2){animation-delay:3.1s}.chips li:nth-child(3){animation-delay:3.2s}
 
 /* teddy + footer */
 .foot{margin-top:auto;padding-top:1.4rem;display:flex;flex-direction:column;align-items:center;text-align:center;animation:fade 1s ease 3s backwards}
